@@ -21,7 +21,7 @@ Sou estudante de Ciência da Computação, com interesse em desenvolvimento de s
 ## Projetos em destaque
 
 <p align="center">
-  <img src="./assets/projetos.svg" width="100%" alt="Projetos: VTuberCam, SimulaFísica 3D, SistemaHotel API REST e Missão Robot.">
+  <img src="./assets/peojetos.svg" width="100%" alt="Projetos: VTuberCam, SimulaFísica 3D, SistemaHotel API REST e Missão Robot.">
 </p>
 
 | Repositório | Área |
