@@ -20,10 +20,6 @@ Sou estudante de Ciência da Computação, com interesse em desenvolvimento de s
 
 ## Projetos em destaque
 
-<p align="center">
-  <img src="./assets/peojetos.svg" width="100%" alt="Projetos: VTuberCam, SimulaFísica 3D, SistemaHotel API REST e Missão Robot.">
-</p>
-
 | Repositório | Área |
 | :--- | :--- |
 | [VTuberCam](https://github.com/RyanSantr/VtuberCam) | Avatares 2D/3D e rastreamento facial |
