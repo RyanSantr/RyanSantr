@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./assets/banner.jpg" width="100%" alt="Ilustração do meu espaço de desenvolvimento: uma impressora, papéis e uma estação de programação em uma sala de arquivos.">
-</p>
-
 <h1 align="center">Ryan dos Santos</h1>
 <p align="center"><strong>Estudante de Ciência da Computação · UNESPAR</strong></p>
 <p align="center">
